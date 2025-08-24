@@ -1,0 +1,90 @@
+Request URL
+https://discord.com/api/v9/channels/1393858230370832570/messages?limit=50
+Request Method
+GET
+Status Code
+200 OK
+Remote Address
+162.159.138.232:443
+Referrer Policy
+strict-origin-when-cross-origin
+alt-svc
+h3=":443"; ma=86400
+cf-cache-status
+BYPASS
+cf-ray
+974473aa8fef21f0-KHI
+content-encoding
+gzip
+content-security-policy
+frame-ancestors 'none'; default-src https://o64374.ingest.sentry.io; report-to csp-sentry; report-uri https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable
+content-type
+application/json
+date
+Sun, 24 Aug 2025 17:08:28 GMT
+nel
+{"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+priority
+u=1,i
+report-to
+{"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=mZVRpfbAy%2BN44825K5qqabBNODeURwDbM9QRCBg0D%2FHGMRsZ8WMITDeuoH1mB4XwQF4kLbRQfWq2i1zxPxPVra1Lm4JVRBQ9YoN3DYeDh0%2BuLucwNK0hWXroID99"}],"group":"cf-nel","max_age":604800}
+reporting-endpoints
+csp-sentry="https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable"
+server
+cloudflare
+server-timing
+cfExtPri
+strict-transport-security
+max-age=31536000; includeSubDomains; preload
+vary
+Accept-Encoding
+via
+1.1 google
+x-content-type-options
+nosniff
+x-discord-features
+chat
+:authority
+discord.com
+:method
+GET
+:path
+/api/v9/channels/1393858230370832570/messages?limit=50
+:scheme
+https
+accept
+*/*
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+en-GB,en-US;q=0.9,en;q=0.8
+authorization
+MTEyODk3Njc5MzI5NTE0Mjk0Mw.Gy_FKO.JuMvxCciiY0BI9ZmuagUeG7dprM8H8tXRgadWs
+cookie
+__dcfduid=ef8bb98068e011f09c0745e0cf6a67f9; __sdcfduid=ef8bb98168e011f09c0745e0cf6a67f937f6468388d4056ec5b9f30ac2aba57262d6f49a7ee91eccab81a15c0dcffcd8; _gcl_au=1.1.108319558.1753397578; locale=en-US; __cfruid=a90f9d917334f6c3edf79de9cb9a61f9c2f4dbb7-1756053867; _cfuvid=0Tm_3y5pYB8QPnG4Jfn_9hf6fKF2rmlNY8AcjBIQ.cE-1756053867682-0.0.1.1-604800000; cf_clearance=zfuLDo_mkl5u8ZRTWd6PkwfLLtoiLVyW1qUAvnHQHks-1756055037-1.2.1.1-FOcvqusudZ8fVda90.q39J3.mRYsObPrx04lqu9fG81bb8rX26PpDQmefLKIInPm2FlmJG3lePOpJXFKwPafhWsyR7F3sMChNU2fnVw3OiJe2MrH55EhA2J6_LV0TLuj5mXN_97FIQuyW7_zAmlgEyDDlGUNCaEbkdtKQn2qQzk1FUUcOXVA5yVvn66lq5n7hEZWcM9EgPqGE1odc8uI6Mdh40ifIWxYVvoN6w4lISI; OptanonConsent=isGpcEnabled=0&datestamp=Sun+Aug+24+2025+22%3A03%3A57+GMT%2B0500+(Pakistan+Standard+Time)&version=202501.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&landingPath=https%3A%2F%2Fdiscord.com%2F&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1
+priority
+u=1, i
+referer
+https://discord.com/channels/@me
+sec-ch-ua
+"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+empty
+sec-fetch-mode
+cors
+sec-fetch-site
+same-origin
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+x-debug-options
+bugReporterEnabled
+x-discord-locale
+en-US
+x-discord-timezone
+Asia/Karachi
+x-super-properties
+eyJvcyI6IldpbmRvd3MiLCJicm93c2VyIjoiQ2hyb21lIiwiZGV2aWNlIjoiIiwic3lzdGVtX2xvY2FsZSI6ImVuLUdCIiwiaGFzX2NsaWVudF9tb2RzIjpmYWxzZSwiYnJvd3Nlcl91c2VyX2FnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzOS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiYnJvd3Nlcl92ZXJzaW9uIjoiMTM5LjAuMC4wIiwib3NfdmVyc2lvbiI6IjEwIiwicmVmZXJyZXIiOiJodHRwczovL3d3dy5nb29nbGUuY29tLyIsInJlZmVycmluZ19kb21haW4iOiJ3d3cuZ29vZ2xlLmNvbSIsInNlYXJjaF9lbmdpbmUiOiJnb29nbGUiLCJyZWZlcnJlcl9jdXJyZW50IjoiIiwicmVmZXJyaW5nX2RvbWFpbl9jdXJyZW50IjoiIiwicmVsZWFzZV9jaGFubmVsIjoic3RhYmxlIiwiY2xpZW50X2J1aWxkX251bWJlciI6NDM2MjMwLCJjbGllbnRfZXZlbnRfc291cmNlIjpudWxsLCJjbGllbnRfbGF1bmNoX2lkIjoiM2JhMDAzYzgtNTk3Yy00MDgyLTljZTItYzJjNmIwMWQ3NWM5IiwibGF1bmNoX3NpZ25hdHVyZSI6IjZlNjZjNDQ4LTUyZTctNDBiMS05MzdjLWJiYWViZTc5ODFiMCIsImNsaWVudF9oZWFydGJlYXRfc2Vzc2lvbl9pZCI6IjQ2NDIwYzQ1LTI2NzMtNDQ3Ny05NWEwLTQxNDgzNjE2ZWE0NSIsImNsaWVudF9hcHBfc3RhdGUiOiJmb2N1c2VkIn0=
